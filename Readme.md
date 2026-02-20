@@ -50,7 +50,7 @@ The only two features that have not been converted with PCA are ```Time``` and `
 
 * Clone this repository:
     ```shell
-    git clone https://github.com/sonnguyen129/Credit-Card-Fraud-Detection
+    git clone https://github.com/ThanhThang5722/Credit-Card-Fraud-Detection.git
     cd Credit-Card-Fraud-Detection
     ```
 
